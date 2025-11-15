@@ -1,0 +1,11 @@
+{
+  "name": "cloudpulse-lambda",
+  "version": "1.0.0",
+  "description": "Serverless Node.js backend for CloudPulse monitoring",
+  "main": "index.js",
+  "type": "module",
+  "dependencies": {
+    "@aws-sdk/client-dynamodb": "^3.500.0",
+    "@aws-sdk/util-dynamodb": "^3.500.0"
+  }
+}
